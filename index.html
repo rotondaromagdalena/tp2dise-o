@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Todo sobre recitales</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body class="bg-white text-dark">
+
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">Todo sobre recitales</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav">
+                <i class="bi bi-list fs-1 text-white"></i>
+            </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="menuNav">
+            <ul class="navbar-nav mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#Fotos">Fotos</a></li>
+        </ul>
+        <button class="btn btn-light ms-3" data-bs-toggle="modal" data-bs-target="#infoModal">
+          Información
+        </button>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+
+<main>
+  <section id="home" class="py-5 bg-light text-center">
+    <div class="container-lg">
+
+      <div class="row mb-5 justify-content-center">
+        <div class="col-12 col-lg-8">
+          <img src="imagenes/Tini1.jpeg" class="img-fluid rounded-3 shadow" alt="Escenario tini">
+        </div>
+      </div>
+
+      <h1 class="fw-bolder display-4 text-uppercase mb-4">FUTTTURA en Tecnópolis</h1>
+      <p class="lead mb-5 px-md-5">
+        Después de un año sin presentarse en vivo, TINI vuelve con una energía renovada y una mirada diferente. Futtttura es su regreso a la música: un show que repasa su camino, sus cambios y los momentos que la hicieron crecer, dando inicio a un nuevo capítulo en su recorrido artístico.
+      </p>
+
+      <div class="row g-4 justify-content-center">
+
+  <div class="col-12 col-md-4">
+      <h5 class="fw-bold mb-3">Los tres escenarios de Futtttura</h5>
+      <p class="text-muted fst-normal small mb-4">
+        Futtttura se vive en tres escenarios distintos, cada uno pensado para mostrar un momento clave del recorrido de TINI. Cambian las luces, las coreos y la estética para acompañar cada transformación, creando un recorrido visual y musical que te hace sentir parte de su historia.
+      </p>
+  </div>
+
+  <div class="col-12 col-md-4">
+      <h5 class="fw-bold mb-3">Artistas invitados</h5>
+      <p class="text-muted fst-normal small mb-4">
+        El show también suma artistas invitados que acompañan a TINI en diferentes canciones. Voces amigas, colaboraciones especiales y apariciones sorpresa que hacen que cada presentación tenga algo único y distinto.
+      </p>
+  </div>
+
+  <div class="col-12 col-md-4">
+      <h5 class="fw-bold mb-3">Ubicaciones</h5>
+      <p class="text-muted fst-normal small mb-4">
+        Futtttura cuenta con un mapa de ubicaciones pensado para que cada persona viva el show de la mejor manera. Sectores sentados, campo y áreas especiales permiten elegir cómo querés disfrutar el recital, con accesos claros y una organización que hace que todo sea más fácil desde que llegás.
+      </p>
+  </div>
+
+</div>
+
+
+      </div>
+    </div>
+  </section>
+
+  <section id="Fotos" class="py-5 bg-white text-center">
+    <div class="container-lg">
+
+      <h2 class="fw-bold mb-5">Momentos Futtttura</h2>
+
+      <p class="text-muted mb-5 px-md-5 fst-italic">
+        Revive lo mejor del recital a través de una galería llena de imágenes que capturan cada instante: las coreos, las luces, las emociones y la energía del público. Cada foto refleja la magia del show y te vuelve a llevar a esa noche inolvidable.
+      </p>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-12 col-md-6">
+          <img src="imagenes/Tini2.jpeg" class="img-fluid rounded-3 shadow border border-2" alt="Tini umdp">
+        </div>
+
+        <div class="col-12 col-md-6">
+          <img src="imagenes/Tini3.jpeg" class="img-fluid rounded-3 shadow border border-2" alt="Tini y jorge">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="bg-dark text-white text-center py-4">
+  <p class="texto-chico">
+    Contacto:
+    <a href="mailto:recitales.buenosaires@gmail.com" class="text-white text-decoration-none">
+      recitales.buenosaires@gmail.com
+    </a>
+  </p>
+</footer>
+
+
+
+<div class="modal fade" id="infoModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+        <div class="modal-header bg-primary text-white">
+        <h5 class="modal-title">Información</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+      <div class="modal-body">
+        En este sitio vas a encontrar datos completos y actualizados sobre recitales: fechas, lugares, entradas, artistas y experiencias. Nuestro objetivo es ayudarte a descubrir nuevos shows, planear tus salidas y acceder a toda la información necesaria en un solo lugar, de forma rápida y clara.
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+</body>
+</html>

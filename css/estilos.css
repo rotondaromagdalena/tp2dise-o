@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root{
+    --bs-primary: violet;
+}
+
+.bg-primary{
+    background-color: var(--bs-primary) !important;
+}
+
+
+#home .lead {
+    font-size: 1.25rem; 
+    font-weight: 400;
+}
+
+
+footer .texto-chico {
+    font-size: 0.85em;
+    color: rgba(255, 255, 255, 0.8);
+    background-color: transparent;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: "Montserrat", sans-serif;
+}
+body, p, .lead, footer p {
+    font-family: "Inter", sans-serif;
+}
+
+
